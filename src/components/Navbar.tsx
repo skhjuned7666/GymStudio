@@ -72,7 +72,7 @@ const Navbar = () => {
                   type='text'
                   id='name'
                   className='w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all duration-300'
-                  placeholder='John Doe'
+                  placeholder='Rahul Sharma'
                 />
               </div>
 
@@ -84,7 +84,7 @@ const Navbar = () => {
                   type='email'
                   id='email'
                   className='w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all duration-300'
-                  placeholder='john@example.com'
+                  placeholder='rahul.sharma@example.com'
                 />
               </div>
 
@@ -107,7 +107,7 @@ const Navbar = () => {
                     type='tel'
                     id='phone'
                     className='w-2/3 px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all duration-300'
-                    placeholder='(123) 456-7890'
+                    placeholder='(987) 654-3210'
                   />
                 </div>
               </div>

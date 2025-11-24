@@ -10,6 +10,7 @@ import ResourcesSection from "@/components/sections/ResourcesSection";
 import ArticlesSection from "@/components/sections/ArticlesSection";
 import CTASection from "@/components/sections/CTASection";
 import Footer from "@/components/Footer";
+import InfiniteMovingCardsDemo from "@/components/infinite-moving-cards-demo";
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
         <VideoSection />
         <ResourcesSection />
         <ArticlesSection />
+        <InfiniteMovingCardsDemo />
         <CTASection />
       </main>
       <Footer />

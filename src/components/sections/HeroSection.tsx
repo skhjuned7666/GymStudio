@@ -33,7 +33,7 @@ const HeroSection = () => {
                 enableHover={true}
                 fontSize='clamp(2.5rem, 5vw, 3.75rem)'
                 fontWeight={600}>
-                Fitness Studio,
+                Fitness Studio..
               </FuzzyText>{" "}
               <span className='bg-gradient-to-r from-green-400 to-cyan-500 bg-clip-text md:pl-22 text-transparent'>
                 Simplified
@@ -130,7 +130,7 @@ const HeroSection = () => {
                       SJ
                     </div>
                     <div>
-                      <p className='font-medium text-white'>Sarah J.</p>
+                      <p className='font-medium text-white'>Priya S.</p>
                       <p className='text-gray-400 text-sm'>Strength Coach</p>
                     </div>
                   </div>

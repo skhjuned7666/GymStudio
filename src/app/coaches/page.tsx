@@ -11,7 +11,7 @@ const CoachesPage = () => {
   const coaches = [
     {
       id: 1,
-      name: "Sarah Johnson",
+      name: "Rohit Sharma",
       role: "Strength & Conditioning Coach",
       description:
         "Specializes in building functional strength and explosive power for athletes and fitness enthusiasts.",
@@ -24,7 +24,7 @@ const CoachesPage = () => {
     },
     {
       id: 2,
-      name: "Michael Chen",
+      name: "Rahul Mehta",
       role: "Fat Loss & Nutrition Specialist",
       description:
         "Helps clients achieve sustainable weight loss through personalized nutrition plans and metabolic training.",
@@ -37,7 +37,7 @@ const CoachesPage = () => {
     },
     {
       id: 3,
-      name: "Emma Rodriguez",
+      name: "Ajinkya Desai",
       role: "Yoga & Mobility Expert",
       description:
         "Focuses on flexibility, injury prevention, and holistic wellness through yoga and mobility training.",
@@ -50,7 +50,7 @@ const CoachesPage = () => {
     },
     {
       id: 4,
-      name: "David Wilson",
+      name: "Vikram Singh",
       role: "Bodybuilding Coach",
       description:
         "Specializes in hypertrophy training and contest preparation for bodybuilders and physique athletes.",
@@ -63,7 +63,7 @@ const CoachesPage = () => {
     },
     {
       id: 5,
-      name: "Priya Sharma",
+      name: "Harsh Reddy",
       role: "Functional Fitness Trainer",
       description:
         "Creates functional movement patterns for everyday activities and sports performance enhancement.",
@@ -80,7 +80,7 @@ const CoachesPage = () => {
     },
     {
       id: 6,
-      name: "James Miller",
+      name: "Anita Patel",
       role: "Senior Fitness Advisor",
       description:
         "Specializes in training clients over 50 with joint-friendly exercises and bone density improvement.",

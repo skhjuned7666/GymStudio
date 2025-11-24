@@ -87,7 +87,7 @@ const TransformationsPage = () => {
   const testimonials = [
     {
       id: 1,
-      name: "Sarah K.",
+      name: "Priya K.",
       quote:
         "Fitness Studio completely changed my approach to fitness. The coaches are knowledgeable and genuinely care about your progress.",
       goal: "General Fitness",

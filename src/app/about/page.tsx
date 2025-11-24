@@ -82,19 +82,19 @@ const AboutPage = () => {
   // Team preview data
   const team = [
     {
-      name: "Sarah Johnson",
+      name: "Priya Sharma",
       role: "Head Coach",
       image:
         "https://images.unsplash.com/photo-1581009137042-c552e485697a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzF8fGJvZHlidWlsZGluZ3xlbnwwfHwwfHx8MA%3D%3D",
     },
     {
-      name: "Michael Chen",
+      name: "Rahul Mehta",
       role: "Strength Coach",
       image:
         "https://images.unsplash.com/photo-1683509602596-f04aca698097?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzJ8fGJvZHlidWlsZGluZ3xlbnwwfHwwfHx8MA%3D%3D",
     },
     {
-      name: "Emma Rodriguez",
+      name: "Anjali Desai",
       role: "Wellness Director",
       image:
         "https://images.unsplash.com/photo-1704223523508-b0d42b9b7722?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTgzfHxib2R5YnVpbGRpbmd8ZW58MHx8MHx8fDA%3D",

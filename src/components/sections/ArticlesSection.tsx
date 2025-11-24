@@ -56,7 +56,7 @@ const ArticlesSection = () => {
       date: "Feb 18, 2025",
       title: "From Desk Job to Marathon Runner",
       description:
-        "How Sarah transformed her health and completed her first marathon in just 12 months.",
+        "How Priya transformed her health and completed her first marathon in just 12 months.",
       image:
         "https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjEyfHxib2R5YnVpbGRpbmd8ZW58MHx8MHx8fDA%3D",
     },
